@@ -41,7 +41,7 @@ setup(
         "gpt_computer_assistant.audio.stt_providers",
     ],
     include_package_data=True,
-    install_requires=["requests==2.32.3", "matplotlib==3.9.0"],
+    install_requires=["requests==2.34.2", "matplotlib==3.9.0"],
     entry_points={
         "console_scripts": ["computerassistant=gpt_computer_assistant.start:start"],
     },
@@ -53,7 +53,7 @@ setup(
         "agentic": ["crewai==0.30.11"],
         "wakeword": ["pvporcupine", "pyaudio"],
         "api": [
-            "flask==3.0.3",
+            "flask==3.1.3",
         ],
         "display": [
 
