@@ -1,4 +1,4 @@
-langgraph==0.2.56
+langgraph==1.0.10
 #pyqt5==5.15.10
 pyqt5==5.15.*
 scipy==1.13.1
@@ -6,8 +6,8 @@ pygame==2.5.2
 soundcard==0.4.3
 openai==1.57.0
 langchain-google-genai==2.0.6
-python-dotenv==1.0.0
-upsonic==0.28.4
+python-dotenv==1.2.3
+upsonic==0.72.0
 pyautogui==0.9.54
 sounddevice==0.4.6
 soundfile==0.12.1
@@ -15,16 +15,16 @@ pydub==0.25.1
 pyscreeze==0.1.30
 pyperclip==1.8.2
 pydantic==2.10.3
-pillow==12.3.0
+pillow==13.0.0
 langchainhub==0.1.18
 langchain-experimental==0.3.3
-opentelemetry-sdk==1.24.0
-opentelemetry-exporter-otlp==1.24.0
+opentelemetry-sdk==1.45.2
+opentelemetry-exporter-otlp==1.45.2
 langchain-groq==0.2.1
-langchain-openai==0.2.11
-langchain==0.3.10
-langchain-community==0.3.10
-langchain-core==0.3.22
+langchain-openai==1.1.14
+langchain==1.3.9
+langchain-community==0.3.27
+langchain-core==1.9.3
 
 # custom tools
 pyperclip==1.8.2
@@ -43,7 +43,7 @@ kot==0.1.2
 screeninfo==0.8.1
 
 anthropic==0.40.0
-langchain-anthropic==0.3.0
+langchain-anthropic==1.4.6
 
 
 
